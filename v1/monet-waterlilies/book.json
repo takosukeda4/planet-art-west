@@ -1,0 +1,255 @@
+{
+ "id": "monet-waterlilies",
+ "title_ja": "モネ 睡蓮と水辺",
+ "title_en": "Monet Water Lilies",
+ "author_ja": "クロード・モネ",
+ "author_en": "Claude Monet",
+ "year": "1890-1926",
+ "kind": "西洋画集",
+ "tier": "有名",
+ "cover": "◎",
+ "source": "シカゴ美術館さん",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "Water Lilies",
+   "source_url": "https://www.artic.edu/artworks/16568",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1906",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Water Lily Pond",
+   "source_url": "https://www.artic.edu/artworks/87088",
+   "credit": "Mr. and Mrs. Lewis Larned Coburn Memorial Collection",
+   "date": "1900",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Water Lily Pond",
+   "source_url": "https://www.artic.edu/artworks/97933",
+   "credit": "Gift of Mrs. Harvey Kaplan",
+   "date": "1917–19",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Arrival of the Normandy Train, Gare Saint-Lazare",
+   "source_url": "https://www.artic.edu/artworks/16571",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1877",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "Stacks of Wheat (End of Summer)",
+   "source_url": "https://www.artic.edu/artworks/64818",
+   "credit": "Gift of Arthur M. Wood, Sr. in memory of Pauline Palmer Wood",
+   "date": "1890–91",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Cliff Walk at Pourville",
+   "source_url": "https://www.artic.edu/artworks/14620",
+   "credit": "Mr. and Mrs. Lewis Larned Coburn Memorial Collection",
+   "date": "1882",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "The Beach at Sainte-Adresse",
+   "source_url": "https://www.artic.edu/artworks/14598",
+   "credit": "Mr. and Mrs. Lewis Larned Coburn Memorial Collection",
+   "date": "1867",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Bordighera",
+   "source_url": "https://www.artic.edu/artworks/81537",
+   "credit": "Potter Palmer Collection",
+   "date": "1884",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Stacks of Wheat (End of Day, Autumn)",
+   "source_url": "https://www.artic.edu/artworks/14624",
+   "credit": "Mr. and Mrs. Lewis Larned Coburn Memorial Collection",
+   "date": "1890–91",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "Branch of the Seine near Giverny (Mist)",
+   "source_url": "https://www.artic.edu/artworks/16564",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1897",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "On the Bank of the Seine, Bennecourt",
+   "source_url": "https://www.artic.edu/artworks/81539",
+   "credit": "Potter Palmer Collection",
+   "date": "1868",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Apples and Grapes",
+   "source_url": "https://www.artic.edu/artworks/16549",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1880",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "The Artist's House at Argenteuil",
+   "source_url": "https://www.artic.edu/artworks/16554",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1873",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "Poppy Field (Giverny)",
+   "source_url": "https://www.artic.edu/artworks/4783",
+   "credit": "Mr. and Mrs. W. W. Kimball Collection",
+   "date": "1890–91",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Houses of Parliament, London",
+   "source_url": "https://www.artic.edu/artworks/16584",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1900–1",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "Rocks at Port-Goulphar, Belle-Île",
+   "source_url": "https://www.artic.edu/artworks/20545",
+   "credit": "Gift of Mr. and Mrs. Chauncey B. Borland",
+   "date": "1886",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "017.jpg",
+   "title": "Charing Cross Bridge, London",
+   "source_url": "https://www.artic.edu/artworks/16544",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1901",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "018.jpg",
+   "title": "Waterloo Bridge, Gray Weather",
+   "source_url": "https://www.artic.edu/artworks/103139",
+   "credit": "Gift of Mrs. Mortimer B. Harris",
+   "date": "1900",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "019.jpg",
+   "title": "Irises",
+   "source_url": "https://www.artic.edu/artworks/4887",
+   "credit": "Art Institute Purchase Fund",
+   "date": "1914–17",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "020.jpg",
+   "title": "Waterloo Bridge, Sunlight Effect",
+   "source_url": "https://www.artic.edu/artworks/20701",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1903",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "021.jpg",
+   "title": "Stacks of Wheat (Sunset, Snow Effect)",
+   "source_url": "https://www.artic.edu/artworks/81545",
+   "credit": "Potter Palmer Collection",
+   "date": "1890–91",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "022.jpg",
+   "title": "Sandvika, Norway",
+   "source_url": "https://www.artic.edu/artworks/86998",
+   "credit": "Gift of Bruce Borland",
+   "date": "1895",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "023.jpg",
+   "title": "Stack of Wheat",
+   "source_url": "https://www.artic.edu/artworks/111318",
+   "credit": "Purchased with funds provided by the Searle Family Trust; Major Acquisitions Centennial Endowment; through prior acquisitions of the Mr. and Mrs. Martin A. Ryerson and Potter Palmer collections; through prior bequest of Jerome Friedman",
+   "date": "1890–91",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "024.jpg",
+   "title": "Étretat: The Beach and the Falaise d'Amont",
+   "source_url": "https://www.artic.edu/artworks/20535",
+   "credit": "Gift of Mrs. John H. (Anne R.) Winterbotham in memory of John H. Winterbotham; Joseph Winterbotham Collection",
+   "date": "1885",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "025.jpg",
+   "title": "The Petite Creuse River",
+   "source_url": "https://www.artic.edu/artworks/81546",
+   "credit": "Potter Palmer Collection",
+   "date": "1889",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "026.jpg",
+   "title": "Vétheuil",
+   "source_url": "https://www.artic.edu/artworks/14634",
+   "credit": "Mr. and Mrs. Lewis Larned Coburn Memorial Collection",
+   "date": "1901",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "027.jpg",
+   "title": "Boats on the Beach at Étretat",
+   "source_url": "https://www.artic.edu/artworks/59927",
+   "credit": "Charles H. and Mary F. S. Worcester Collection",
+   "date": "1885",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "028.jpg",
+   "title": "Venice, Palazzo Dario",
+   "source_url": "https://www.artic.edu/artworks/14630",
+   "credit": "Mr. and Mrs. Lewis Larned Coburn Memorial Collection",
+   "date": "1908",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "029.jpg",
+   "title": "Stack of Wheat (Thaw, Sunset)",
+   "source_url": "https://www.artic.edu/artworks/100191",
+   "credit": "Gift of Mr. and Mrs. Daniel C. Searle",
+   "date": "1890–91",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "030.jpg",
+   "title": "Stack of Wheat (Snow Effect, Overcast Day)",
+   "source_url": "https://www.artic.edu/artworks/16560",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1890–91",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  }
+ ],
+ "key_plate": "001.jpg"
+}

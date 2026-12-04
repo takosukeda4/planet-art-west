@@ -1,0 +1,175 @@
+{
+ "id": "winslow-homer",
+ "title_ja": "ウィンスロー・ホーマー",
+ "title_en": "Winslow Homer",
+ "author_ja": "ウィンスロー・ホーマー",
+ "author_en": "Winslow Homer",
+ "year": "1870-1910",
+ "kind": "西洋画集",
+ "tier": "ニッチ",
+ "cover": "",
+ "source": "シカゴ美術館さん",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "The Herring Net",
+   "source_url": "https://www.artic.edu/artworks/25865",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1885",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "After the Hurricane, Bahamas",
+   "source_url": "https://www.artic.edu/artworks/16776",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1899",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Croquet Scene",
+   "source_url": "https://www.artic.edu/artworks/44018",
+   "credit": "Friends of American Art Collection; Goodman Fund",
+   "date": "1866",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "The Water Fan",
+   "source_url": "https://www.artic.edu/artworks/38666",
+   "credit": "Gift of Dorothy A., John A., Jr., and Christopher Holabird in memory of William and Mary Holabird",
+   "date": "1898/99",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "The Gulf Stream",
+   "source_url": "https://www.artic.edu/artworks/16794",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "probably 1899, dated by the artist \"1889\"",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Life-Size Black Bass",
+   "source_url": "https://www.artic.edu/artworks/189152",
+   "credit": "Bequest of Brooks McCormick",
+   "date": "1904",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Stowing Sail",
+   "source_url": "https://www.artic.edu/artworks/16831",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1903",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "North Woods Club, Adirondacks (The Interrupted Tete-a-Tete)",
+   "source_url": "https://www.artic.edu/artworks/113100",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1892",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Mount Washington",
+   "source_url": "https://www.artic.edu/artworks/75957",
+   "credit": "Gift of Mrs. Richard E. Danielson and Mrs. Chauncey McCormick",
+   "date": "1869",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "Peach Blossoms",
+   "source_url": "https://www.artic.edu/artworks/55494",
+   "credit": "Gift of George B. Harrington",
+   "date": "1878",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Coast of Maine",
+   "source_url": "https://www.artic.edu/artworks/8971",
+   "credit": "Arthur Jerome Eddy Memorial Collection",
+   "date": "1893",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Breaking Storm, Coast of Maine",
+   "source_url": "https://www.artic.edu/artworks/16779",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1894",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "For to Be a Farmer's Boy",
+   "source_url": "https://www.artic.edu/artworks/93433",
+   "credit": "Gift of Mrs. George T. Langhorne in memory of Edward Carson Waller",
+   "date": "1887",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "The Rapids, Hudson River, Adirondacks",
+   "source_url": "https://www.artic.edu/artworks/16823",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1894",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Netting the Fish",
+   "source_url": "https://www.artic.edu/artworks/14837",
+   "credit": "Olivia Shaler Swan Memorial Collection",
+   "date": "1889",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "Fishing off Scarborough",
+   "source_url": "https://www.artic.edu/artworks/16788",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1882",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "017.jpg",
+   "title": "Adirondacks Guide",
+   "source_url": "https://www.artic.edu/artworks/16772",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1892",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "018.jpg",
+   "title": "The Watcher, Tynemouth",
+   "source_url": "https://www.artic.edu/artworks/16840",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1882",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "019.jpg",
+   "title": "Boy in Boat, Gloucester",
+   "source_url": "https://www.artic.edu/artworks/16800",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1880/81",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "020.jpg",
+   "title": "Flamborough Head, England",
+   "source_url": "https://www.artic.edu/artworks/16791",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1882",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  }
+ ],
+ "key_plate": "001.jpg"
+}

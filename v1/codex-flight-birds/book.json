@@ -1,0 +1,142 @@
+{
+ "id": "codex-flight-birds",
+ "title_ja": "鳥の飛翔に関する手稿",
+ "title_en": "Codex on the Flight of Birds",
+ "author_ja": "レオナルド・ダ・ヴィンチ",
+ "author_en": "Leonardo da Vinci",
+ "year": "1505頃",
+ "kind": "写本・手稿",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "Codice Volo 01R mod.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_01R_mod.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Codice Volo 02R mod.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_02R_mod.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Codice Volo 03R mod.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_03R_mod.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Codice Volo 04R mod.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_04R_mod.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "Codice Volo 05R mod.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_05R_mod.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Codice Volo 06R mod.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_06R_mod.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Codice Volo 07R mod.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_07R_mod.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Codice Volo 08V mod.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_08V_mod.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Codice Volo 09V mod.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_09V_mod.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "Codice Volo 10V mod.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_10V_mod.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Codice Volo 11V mod.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_11V_mod.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Codice Volo 12V mod.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_12V_mod.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "Codice Volo 13V mod.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_13V_mod.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "Codice Volo 14V mod.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_14V_mod.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Codice Volo 16R.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_16R.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "Codice Volo 17R.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codice_Volo_17R.jpg",
+   "credit": "Biblioteca Reale di Torino",
+   "date": "1505-01-01",
+   "license": "Public domain (Wikimedia Commons)"
+  }
+ ],
+ "key_plate": "001.jpg",
+ "source": "Wikimedia Commonsさん",
+ "license_note": "PD-old / PD-Art（ファイルごとに確認）"
+}

@@ -1,0 +1,167 @@
+{
+ "id": "redon",
+ "title_ja": "オディロン・ルドン",
+ "title_en": "Redon",
+ "author_ja": "オディロン・ルドン",
+ "author_en": "Odilon Redon",
+ "year": "1880-1916",
+ "kind": "西洋画集",
+ "tier": "ニッチ",
+ "cover": "",
+ "source": "シカゴ美術館さん",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "Flower Clouds",
+   "source_url": "https://www.artic.edu/artworks/76395",
+   "credit": "Through prior bequest of Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "c. 1903",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Guardian Spirit of the Waters",
+   "source_url": "https://www.artic.edu/artworks/90316",
+   "credit": "David Adler Collection",
+   "date": "1878",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Still Life with Flowers",
+   "source_url": "https://www.artic.edu/artworks/110982",
+   "credit": "Gift of Mary and Leigh Block",
+   "date": "1905",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Flowers: Poppies and Daisies",
+   "source_url": "https://www.artic.edu/artworks/94240",
+   "credit": "Bequest of Mrs. Clive Runnells",
+   "date": "c. 1867",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "Sita",
+   "source_url": "https://www.artic.edu/artworks/80594",
+   "credit": "Joseph Winterbotham Collection",
+   "date": "c. 1893",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Melancholy",
+   "source_url": "https://www.artic.edu/artworks/96841",
+   "credit": "Margaret Day Blake, Mr. and Mrs. Henry C.Woods, and William McCallin McKee Memorial Endowments",
+   "date": "1876",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Strange Flower (Little Sister of the Poor)",
+   "source_url": "https://www.artic.edu/artworks/90326",
+   "credit": "David Adler Collection",
+   "date": "1880",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Portrait of Ari Redon",
+   "source_url": "https://www.artic.edu/artworks/68418",
+   "credit": "Bequest of Kate L. Brewster",
+   "date": "c. 1898",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Death: \"My irony surpasses all others!\", plate 3 of 6",
+   "source_url": "https://www.artic.edu/artworks/79470",
+   "credit": "The Stickney Collection",
+   "date": "1889",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "The Misshapen Polyp Floated on the Shores, a Sort of Smiling and Hideous Cyclops, plate 3 of 8 from \"Les Origines\"",
+   "source_url": "https://www.artic.edu/artworks/79347",
+   "credit": "The Stickney Collection",
+   "date": "1883",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "A Mask Sounds the Funeral Knell, plate three from To Edgar Poe",
+   "source_url": "https://www.artic.edu/artworks/79336",
+   "credit": "The Stickney Collection",
+   "date": "1882",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Saint John the Baptist, with Sketch of Head",
+   "source_url": "https://www.artic.edu/artworks/15863",
+   "credit": "Mr. and Mrs. Carter H. Harrison Collection",
+   "date": "n.d.",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "There Was Perhaps a First Vision Attempted in the Flower, plate 2 of 8 from \"Les Origines\"",
+   "source_url": "https://www.artic.edu/artworks/79345",
+   "credit": "The Stickney Collection",
+   "date": "1883",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "The Eye, Like a Strange Balloon Moves Towards Infinity, plate one from To Edgar Poe",
+   "source_url": "https://www.artic.edu/artworks/79332",
+   "credit": "The Stickney Collection",
+   "date": "1882",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Everywhere eyeballs are aflame, plate 9 from The Temptation of Saint Anthony (1st series)",
+   "source_url": "https://www.artic.edu/artworks/79459",
+   "credit": "The Stickney Collection",
+   "date": "1888",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "The Marsh Flower, a Sad Human Head, plate 2 of 6",
+   "source_url": "https://www.artic.edu/artworks/79362",
+   "credit": "The Stickney Collection",
+   "date": "1885",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "017.jpg",
+   "title": "Cauldron of the Sorceress",
+   "source_url": "https://www.artic.edu/artworks/90324",
+   "credit": "David Adler Collection",
+   "date": "1879",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "018.jpg",
+   "title": "Cain and Abel",
+   "source_url": "https://www.artic.edu/artworks/79266",
+   "credit": "The Stickney Collection",
+   "date": "1886",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "019.jpg",
+   "title": "Primitive Man",
+   "source_url": "https://www.artic.edu/artworks/90808",
+   "credit": "Through prior bequest of Mr. and Mrs. Martin A. Ryerson",
+   "date": "1872",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  }
+ ],
+ "key_plate": "001.jpg"
+}

@@ -1,0 +1,126 @@
+{
+ "id": "flamsteed-atlas",
+ "title_ja": "フラムスティード天球図譜",
+ "title_en": "Atlas Coelestis",
+ "author_ja": "ジョン・フラムスティード",
+ "author_en": "John Flamsteed",
+ "year": "1729",
+ "kind": "天文",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "Atlas Coelestis (Flamsteed) 3993.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_Coelestis_(Flamsteed)_3993.jpg",
+   "credit": "Atlas Coelestis (Flamsteed) 3993",
+   "date": "2011-04-09 12:33",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Atlas Coelestis by John Flamsteed (1729) 002.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_Coelestis_by_John_Flamsteed_(1729)_002.jpg",
+   "credit": "https://www.raremaps.com/gallery/detail/66646/atlas-coelestis-flamsteed",
+   "date": "1729",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Atlas Coelestis by John Flamsteed (1729) 006.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_Coelestis_by_John_Flamsteed_(1729)_006.jpg",
+   "credit": "https://www.raremaps.com/gallery/detail/66646/atlas-coelestis-flamsteed",
+   "date": "1729",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Atlas Coelestis by John Flamsteed (1729) 010.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_Coelestis_by_John_Flamsteed_(1729)_010.jpg",
+   "credit": "https://www.raremaps.com/gallery/detail/66646/atlas-coelestis-flamsteed",
+   "date": "1729",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "Atlas Coelestis by John Flamsteed (1729) 014.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_Coelestis_by_John_Flamsteed_(1729)_014.jpg",
+   "credit": "https://www.raremaps.com/gallery/detail/66646/atlas-coelestis-flamsteed",
+   "date": "1729",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Atlas Coelestis by John Flamsteed (1729) 020.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_Coelestis_by_John_Flamsteed_(1729)_020.jpg",
+   "credit": "https://www.raremaps.com/gallery/detail/66646/atlas-coelestis-flamsteed",
+   "date": "1729",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Atlas Coelestis by John Flamsteed (1729) 024.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_Coelestis_by_John_Flamsteed_(1729)_024.jpg",
+   "credit": "https://www.raremaps.com/gallery/detail/66646/atlas-coelestis-flamsteed",
+   "date": "1729",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Atlas Coelestis by John Flamsteed (1729) 028.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_Coelestis_by_John_Flamsteed_(1729)_028.jpg",
+   "credit": "https://www.raremaps.com/gallery/detail/66646/atlas-coelestis-flamsteed",
+   "date": "1729",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Atlas Coelestis by John Flamsteed (1729) 032.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_Coelestis_by_John_Flamsteed_(1729)_032.jpg",
+   "credit": "https://www.raremaps.com/gallery/detail/66646/atlas-coelestis-flamsteed",
+   "date": "1729",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "Atlas Coelestis by John Flamsteed (1729) 036.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_Coelestis_by_John_Flamsteed_(1729)_036.jpg",
+   "credit": "https://www.raremaps.com/gallery/detail/66646/atlas-coelestis-flamsteed",
+   "date": "1729",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Atlas coelestis 1742 (139190396).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_coelestis_1742_(139190396).jpg",
+   "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/atlas-coelestis-in-qvo-mvndvs-spctabilis-et-in-eodem-stellarv",
+   "date": "",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Atlas coelestis 1742 (139191193).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_coelestis_1742_(139191193).jpg",
+   "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/atlas-coelestis-in-qvo-mvndvs-spctabilis-et-in-eodem-stellarv",
+   "date": "",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "Atlas coelestis 1742 (139191878).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_coelestis_1742_(139191878).jpg",
+   "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/atlas-coelestis-in-qvo-mvndvs-spctabilis-et-in-eodem-stellarv",
+   "date": "",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "Atlas coelestis 1742 (139193224).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_coelestis_1742_(139193224).jpg",
+   "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/atlas-coelestis-in-qvo-mvndvs-spctabilis-et-in-eodem-stellarv",
+   "date": "",
+   "license": "Public domain (Wikimedia Commons)"
+  }
+ ],
+ "key_plate": "001.jpg",
+ "source": "Wikimedia Commonsさん",
+ "license_note": "PD-old / PD-Art（ファイルごとに確認）"
+}

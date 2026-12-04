@@ -1,0 +1,206 @@
+{
+ "id": "goya-caprichos",
+ "title_ja": "ゴヤ ロス・カプリチョス",
+ "title_en": "Los Caprichos",
+ "author_ja": "フランシスコ・デ・ゴヤ",
+ "author_en": "Francisco de Goya",
+ "year": "1799",
+ "kind": "西洋画集",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "A bad night (Mala noche), plate 36 from \"Los Caprichos\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/333783",
+   "credit": "Gift of Walter E. Sachs, 1916",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Tantalus (Tantalo), plate 9 from \"Los Caprichos\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/333785",
+   "credit": "Gift of Walter E. Sachs, 1916",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Plate 9: Tantalus (Tantalo), from \"Los Caprichos\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/333946",
+   "credit": "Harris Brisbane Dick Fund, 1930",
+   "date": "ca. 1798–99",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Plate 15: Pretty Advice (Bellos Consejos), from \"Los Caprichos\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/333948",
+   "credit": "Harris Brisbane Dick Fund, 1930",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "Plate 64 from \"Los Caprichos\": Bon Voyage (Buen Viage)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334184",
+   "credit": "Gift of David A. Jacobs, 1958",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Plate 44 from \"Los Caprichos\": They spin finely (Hilan delgado)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/338474",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Plate 3 from \"Los Caprichos\": Here comes the bogey-man (Que viene el Coco)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/360412",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Plate 66 from \"Los Caprichos\": There it goes (Allá vá eso)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/360418",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Plate 55 from \"Los Caprichos\": Until death (Hasta la muerte)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/369649",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "Plate 42 from \"Los Caprichos\": Thou who canst not (Tu que no puedes)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/370575",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Plate 49  from \"Los Caprichos\": Hobgoblins (Duendecitos)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/371683",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Plate 4 from \"Los Caprichos\": Nanny's boy (El de la rollona)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/377806",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "Plate 16  from \"Los Caprichos\": For heaven's sake: and it was her mother (Dios la Perdone: Y era su madre)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/377822",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "Plate 23 from \"Los Caprichos\": These specks of dust (Aquellos polbos)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/377829",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Plate 13 from \"Los Caprichos\": They are hot (Estan calientes)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/378016",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "Plate 9 from \"Los Caprichos\": Tantalus (Tantalo)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/378018",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "017.jpg",
+   "title": "Plate 33 from \"Los Caprichos\": To the Count Palatine (Al Conde Palatino)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/378027",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "018.jpg",
+   "title": "Plate 46 from \"Los Caprichos\": Correction (Correccion)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/378038",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "019.jpg",
+   "title": "Plate 19 from \"Los Caprichos\": All will fall (Todos Caerán)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/380463",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "020.jpg",
+   "title": "Plate 30 from \"Los Caprichos\": Why hide them? (Porque esconderlos?)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/380466",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "021.jpg",
+   "title": "Plate 28 from \"Los Caprichos\": Hush (Chiton)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/380470",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "022.jpg",
+   "title": "Plate 36 from \"Los Caprichos\": A bad night (Mala noche)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/380473",
+   "credit": "Gift of Mrs. Grafton H. Pyne, 1951",
+   "date": "1881–86",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "023.jpg",
+   "title": "Plate 70 from \"Los Caprichos\": Devout Profession (Devota profesion)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/380482",
+   "credit": "Gift of M. Knoedler & Co., 1918",
+   "date": "1799",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "024.jpg",
+   "title": "Plate 22 from 'Los Caprichos': Poor little girls! (Probrecitas!)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/380541",
+   "credit": "Gift of Harry G. Friedman, 1962",
+   "date": "1799, posthumous impression",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  }
+ ],
+ "key_plate": "001.jpg",
+ "source": "メトロポリタン美術館さん（Met Open Access）",
+ "license_note": "CC0（isPublicDomain）"
+}

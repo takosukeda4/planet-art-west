@@ -1,0 +1,206 @@
+{
+ "id": "toulouse-lautrec",
+ "title_ja": "ロートレック ポスターと素描",
+ "title_en": "Toulouse-Lautrec",
+ "author_ja": "アンリ・ド・トゥールーズ＝ロートレック",
+ "author_en": "Henri de Toulouse-Lautrec",
+ "year": "1890-1901",
+ "kind": "西洋画集",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "Cover Design for \"Les Vieilles Histoires\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/330120",
+   "credit": "Bequest of Nanette B. Kelekian, 2020",
+   "date": "1893",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "A Scene from Offenbach's La Belle Hélène",
+   "source_url": "https://www.metmuseum.org/art/collection/search/333853",
+   "credit": "Harris Brisbane Dick Fund, 1923",
+   "date": "1900",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Adolphe (The Sad Young Man)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/333897",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "1894",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Jane Avril",
+   "source_url": "https://www.metmuseum.org/art/collection/search/333993",
+   "credit": "Harris Brisbane Dick Fund, 1932",
+   "date": "1893",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "May Belfort",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334061",
+   "credit": "Gift of Bessie Potter Vonnoh, 1941",
+   "date": "1895",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "The Seated Clowness (Mademoiselle Cha-u-ka-o), from \"Elles\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334094",
+   "credit": "Alfred Stieglitz Collection, 1949",
+   "date": "1896",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Why Not? . . . Once is Not to Make a Habit of It",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334107",
+   "credit": "Alfred Stieglitz Collection, 1949",
+   "date": "1893",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Marie-Louise Marsy",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334123",
+   "credit": "Alfred Stieglitz Collection, 1949",
+   "date": "1898",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "The Clown: M. Joret",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334139",
+   "credit": "Gift of Mr. and Mrs. Justin K. Thannhauser, 1951",
+   "date": "1885",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "Louise Blouet \"Le Margoin\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334194",
+   "credit": "Bequest of Clifford A. Furst, 1958",
+   "date": "1900",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Miss Loïe Fuller",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334291",
+   "credit": "Rogers Fund, 1970",
+   "date": "1893",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "A Woman and a Man on Horseback",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334327",
+   "credit": "The Lesley and Emma Sheafer Collection, Bequest of Emma A. Sheafer, 1974",
+   "date": "1879–81",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "The Box with the Gilded Mask",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334382",
+   "credit": "Bequest of Scofield Thayer, 1982",
+   "date": "1894",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "At the Moulin Rouge:  The Franco-Russian Alliance",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334396",
+   "credit": "Bequest of Scofield Thayer, 1982",
+   "date": "1893",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Mademoiselle Lender and Baron",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334731",
+   "credit": "Bequest of Scofield Thayer, 1982",
+   "date": "1893",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "Cover for \"L'Estampe originale, Album I, publiée par les Journal des Artistes\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/340098",
+   "credit": "Rogers Fund, 1922",
+   "date": "1893",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "017.jpg",
+   "title": "Skating, from Le Rire, No. 62, 11 January 1896",
+   "source_url": "https://www.metmuseum.org/art/collection/search/340101",
+   "credit": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1962",
+   "date": "1896",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "018.jpg",
+   "title": "Jeanne, prends sans qu'on te voie . . . , from Le Rire, No. 129, 24 April 1897",
+   "source_url": "https://www.metmuseum.org/art/collection/search/340103",
+   "credit": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1962",
+   "date": "1897",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "019.jpg",
+   "title": "Madame Thadée Natanson (Misia Godebska, 1872–1950) at the Theater",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437833",
+   "credit": "Gift of Mr. and Mrs. Richard Rodgers, 1964",
+   "date": "1895",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "020.jpg",
+   "title": "The Englishman (William Tom Warrener, 1861–1934) at the Moulin Rouge",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437835",
+   "credit": "Bequest of Miss Adelaide Milton de Groot (1876-1967), 1967",
+   "date": "1892",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "021.jpg",
+   "title": "The Sofa",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437837",
+   "credit": "Rogers Fund, 1951",
+   "date": "ca. 1894–96",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "022.jpg",
+   "title": "Émilie",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437839",
+   "credit": "The Lesley and Emma Sheafer Collection, Bequest of Emma A. Sheafer, 1973",
+   "date": "late 1890s",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "023.jpg",
+   "title": "Henri-Gabriel Ibels (1867–1936)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/438017",
+   "credit": "The Walter H. and Leonore Annenberg Collection, Bequest of Walter H. Annenberg, 2002",
+   "date": "1892–93",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "024.jpg",
+   "title": "At the Circus: The Spanish Walk (Au Cirque: Le Pas espagnol)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/459241",
+   "credit": "Robert Lehman Collection, 1975",
+   "date": "1899",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  }
+ ],
+ "key_plate": "001.jpg",
+ "source": "メトロポリタン美術館さん（Met Open Access）",
+ "license_note": "CC0（isPublicDomain）"
+}

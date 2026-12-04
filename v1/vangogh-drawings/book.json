@@ -1,0 +1,174 @@
+{
+ "id": "vangogh-drawings",
+ "title_ja": "ゴッホ 素描と版画",
+ "title_en": "Van Gogh Drawings",
+ "author_ja": "フィンセント・ファン・ゴッホ",
+ "author_en": "Vincent van Gogh",
+ "year": "1880-90",
+ "kind": "西洋画集",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "The Zouave",
+   "source_url": "https://www.metmuseum.org/art/collection/search/335536",
+   "credit": "Gift of Emanie Philips, 1962",
+   "date": "ca. June 20, 1888",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Wheat Field",
+   "source_url": "https://www.metmuseum.org/art/collection/search/335537",
+   "credit": "Gift of Mrs. Max J.H. Rossbach, 1964",
+   "date": "July 1888",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Nursery on Schenkweg",
+   "source_url": "https://www.metmuseum.org/art/collection/search/335538",
+   "credit": "Bequest of Walter C. Baker, 1971",
+   "date": "March–May 1882",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Street in Saintes-Maries-de-la-Mer",
+   "source_url": "https://www.metmuseum.org/art/collection/search/336318",
+   "credit": "Bequest of Abby Aldrich Rockefeller, 1948",
+   "date": "ca. July 15, 1888",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "Corridor in the Asylum",
+   "source_url": "https://www.metmuseum.org/art/collection/search/336327",
+   "credit": "Bequest of Abby Aldrich Rockefeller, 1948",
+   "date": "September 1889",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Bouquet of Flowers in a Vase",
+   "source_url": "https://www.metmuseum.org/art/collection/search/436525",
+   "credit": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 1993, Bequest of Walter H. Annenberg, 2002",
+   "date": "1890",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "First Steps, after Millet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/436526",
+   "credit": "Gift of George N. and Helen M. Richard, 1964",
+   "date": "1890",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "The Flowering Orchard",
+   "source_url": "https://www.metmuseum.org/art/collection/search/436527",
+   "credit": "The Mr. and Mrs. Henry Ittleson Jr. Purchase Fund, 1956",
+   "date": "1888",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Irises",
+   "source_url": "https://www.metmuseum.org/art/collection/search/436528",
+   "credit": "Gift of Adele R. Levy, 1958",
+   "date": "1890",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "L'Arlésienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848–1911)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/436529",
+   "credit": "Bequest of Sam A. Lewisohn, 1951",
+   "date": "1888–89",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Peasant Woman Cooking by a Fireplace",
+   "source_url": "https://www.metmuseum.org/art/collection/search/436531",
+   "credit": "Gift of Mr. and Mrs. Mortimer Hays, 1984",
+   "date": "1885",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/436532",
+   "credit": "Bequest of Miss Adelaide Milton de Groot (1876-1967), 1967",
+   "date": "1887",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "Shoes",
+   "source_url": "https://www.metmuseum.org/art/collection/search/436533",
+   "credit": "Purchase, The Annenberg Foundation Gift, 1992",
+   "date": "1888",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "Roses",
+   "source_url": "https://www.metmuseum.org/art/collection/search/436534",
+   "credit": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 1993, Bequest of Walter H. Annenberg, 2002",
+   "date": "1890",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Wheat Field with Cypresses",
+   "source_url": "https://www.metmuseum.org/art/collection/search/436535",
+   "credit": "Purchase, The Annenberg Foundation Gift, 1993",
+   "date": "1889",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "Cypresses",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437980",
+   "credit": "Rogers Fund, 1949",
+   "date": "1889",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "017.jpg",
+   "title": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437984",
+   "credit": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 1996, Bequest of Walter H. Annenberg, 2002",
+   "date": "1889",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "018.jpg",
+   "title": "Olive Trees",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437998",
+   "credit": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 1998, Bequest of Walter H. Annenberg, 2002",
+   "date": "1889",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "019.jpg",
+   "title": "The Potato Peeler (reverse: Self-Portrait with a Straw Hat)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/438722",
+   "credit": "Bequest of Miss Adelaide Milton de Groot (1876-1967), 1967",
+   "date": "1885",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "020.jpg",
+   "title": "Madame Roulin and Her Baby",
+   "source_url": "https://www.metmuseum.org/art/collection/search/459123",
+   "credit": "Robert Lehman Collection, 1975",
+   "date": "1888",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  }
+ ],
+ "key_plate": "001.jpg",
+ "source": "メトロポリタン美術館さん（Met Open Access）",
+ "license_note": "CC0（isPublicDomain）"
+}

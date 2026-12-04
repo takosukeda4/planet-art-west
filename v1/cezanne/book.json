@@ -1,0 +1,206 @@
+{
+ "id": "cezanne",
+ "title_ja": "セザンヌ 山と林檎",
+ "title_en": "Cézanne",
+ "author_ja": "ポール・セザンヌ",
+ "author_en": "Paul Cezanne",
+ "year": "1880-1906",
+ "kind": "西洋画集",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "Bathers Under a Bridge (recto); Study after Houdon's Ecorché (verso)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334173",
+   "credit": "Maria DeWitt Jesup Fund, 1951; acquired from The Museum of Modern Art, Lillie P. Bliss Collection",
+   "date": "1894–98 (verso); 1900–06 (recto)",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Studies of a tree (recto and verso)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334238",
+   "credit": "Gift of Mr. and Mrs. Daniel H. Silberberg, 1962",
+   "date": "1887–90",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Bathers (recto); Still Life (verso)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334257",
+   "credit": "Gift of Mrs. Mabel Rossbach, 1964",
+   "date": "ca. 1890 (recto) – 1900 (verso)",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Landscape (recto); Sketch of rocks(?) (verso)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334318",
+   "credit": "Gift of Mrs. Marshall Field, 1972",
+   "date": "1890-95",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "In the Oise Valley",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334350",
+   "credit": "Bequest of Mary Cushing Fosburgh, 1978",
+   "date": "1878–80",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Entrance to a Garden",
+   "source_url": "https://www.metmuseum.org/art/collection/search/334369",
+   "credit": "Gift of C. Douglas Dillon, 1982",
+   "date": "1878–80",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Head of Silenus",
+   "source_url": "https://www.metmuseum.org/art/collection/search/348027",
+   "credit": "Anonymous Gift, 1965",
+   "date": "1855–1906",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Exhibition Announcement and Catalogue for a Cézanne show at the Galerie Vollard (May 9–June 10, 1898)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/350458",
+   "credit": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1950",
+   "date": "1898",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "The Large Bathers (Les Baigneurs)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/359875",
+   "credit": "Rogers Fund, 1922",
+   "date": "ca. 1898",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "The Large Bathers (Les Baigneurs)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/360123",
+   "credit": "Bequest of Scofield Thayer, Estate of Scofield Thayer, 1984",
+   "date": "1898",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Bathers (recto); Landscape (verso)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/364093",
+   "credit": "The Walter H. and Leonore Annenberg Collection, Bequest of Walter H. Annenberg, 2002",
+   "date": "ca. 1888 (recto); n.d. (verso)",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Bathers",
+   "source_url": "https://www.metmuseum.org/art/collection/search/435867",
+   "credit": "Bequest of Joan Whitney Payson, 1975",
+   "date": "1874–75",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "The Card Players",
+   "source_url": "https://www.metmuseum.org/art/collection/search/435868",
+   "credit": "Bequest of Stephen C. Clark, 1960",
+   "date": "1890–92",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "Antoine Dominique Sauveur Aubert (born 1817), the Artist's Uncle",
+   "source_url": "https://www.metmuseum.org/art/collection/search/435870",
+   "credit": "Wolfe Fund, 1951; acquired from The Museum of Modern Art, Lillie P. Bliss Collection",
+   "date": "1866",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Gardanne",
+   "source_url": "https://www.metmuseum.org/art/collection/search/435871",
+   "credit": "Gift of Dr. and Mrs. Franz H. Hirschland, 1957",
+   "date": "1885–86",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "The Gulf of Marseille Seen from L'Estaque",
+   "source_url": "https://www.metmuseum.org/art/collection/search/435872",
+   "credit": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+   "date": "ca. 1885",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "017.jpg",
+   "title": "The House with the Cracked Walls",
+   "source_url": "https://www.metmuseum.org/art/collection/search/435874",
+   "credit": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 1993, Bequest of Walter H. Annenberg, 2002",
+   "date": "1892–94",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "018.jpg",
+   "title": "Madame Cézanne (Hortense Fiquet, 1850–1922) in the Conservatory",
+   "source_url": "https://www.metmuseum.org/art/collection/search/435875",
+   "credit": "Bequest of Stephen C. Clark, 1960",
+   "date": "1891",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "019.jpg",
+   "title": "Mont Sainte-Victoire and the Viaduct of the Arc River Valley",
+   "source_url": "https://www.metmuseum.org/art/collection/search/435877",
+   "credit": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+   "date": "1882–85",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "020.jpg",
+   "title": "Mont Sainte-Victoire",
+   "source_url": "https://www.metmuseum.org/art/collection/search/435878",
+   "credit": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 1994, Bequest of Walter H. Annenberg, 2002",
+   "date": "ca. 1902–6",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "021.jpg",
+   "title": "The Pool at Jas de Bouffan",
+   "source_url": "https://www.metmuseum.org/art/collection/search/435879",
+   "credit": "Bequest of Stephen C. Clark, 1960",
+   "date": "ca. 1885–86",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "022.jpg",
+   "title": "Still Life with a Ginger Jar and Eggplants",
+   "source_url": "https://www.metmuseum.org/art/collection/search/435881",
+   "credit": "Bequest of Stephen C. Clark, 1960",
+   "date": "1893–94",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "023.jpg",
+   "title": "Still Life with Apples and a Pot of Primroses",
+   "source_url": "https://www.metmuseum.org/art/collection/search/435882",
+   "credit": "Bequest of Sam A. Lewisohn, 1951",
+   "date": "ca. 1890",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "024.jpg",
+   "title": "Still Life with Jar, Cup, and Apples",
+   "source_url": "https://www.metmuseum.org/art/collection/search/435884",
+   "credit": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+   "date": "ca. 1877",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  }
+ ],
+ "key_plate": "001.jpg",
+ "source": "メトロポリタン美術館さん（Met Open Access）",
+ "license_note": "CC0（isPublicDomain）"
+}

@@ -1,0 +1,175 @@
+{
+ "id": "whistler",
+ "title_ja": "ホイッスラー 夜想曲",
+ "title_en": "Whistler",
+ "author_ja": "ジェームズ・マクニール・ホイッスラー",
+ "author_en": "James McNeill Whistler",
+ "year": "1860-1900",
+ "kind": "西洋画集",
+ "tier": "ニッチ",
+ "cover": "",
+ "source": "シカゴ美術館さん",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "Nocturne: Blue and Gold—Southampton Water",
+   "source_url": "https://www.artic.edu/artworks/56905",
+   "credit": "Stickney Fund",
+   "date": "1872",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Butterfly",
+   "source_url": "https://www.artic.edu/artworks/14488",
+   "credit": "Gift of Walter S. Brewster",
+   "date": "c. 1890",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Design cover for West Point Song of the Graduates",
+   "source_url": "https://www.artic.edu/artworks/14482",
+   "credit": "Gift of Walter S. Brewster",
+   "date": "1852",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Coast Scene, Bathers",
+   "source_url": "https://www.artic.edu/artworks/14309",
+   "credit": "Walter S. Brewster Collection",
+   "date": "1884–85",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "Grey and Silver: Old Battersea Reach",
+   "source_url": "https://www.artic.edu/artworks/81574",
+   "credit": "Gift of Honoré and Potter Palmer",
+   "date": "1863",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "The Artist in His Studio",
+   "source_url": "https://www.artic.edu/artworks/65709",
+   "credit": "Friends of American Art Collection",
+   "date": "1865–66",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Arrangement in Flesh Color and Brown: Portrait of Arthur Jerome Eddy",
+   "source_url": "https://www.artic.edu/artworks/8958",
+   "credit": "Arthur Jerome Eddy Memorial Collection",
+   "date": "1894",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Whistler's Mother",
+   "source_url": "https://www.artic.edu/artworks/190729",
+   "credit": "Gift of Walter S. Brewster",
+   "date": "1871",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Butterfly",
+   "source_url": "https://www.artic.edu/artworks/14490",
+   "credit": "Gift of Walter S. Brewster",
+   "date": "c. 1890",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "Violet and Silver—The Deep Sea",
+   "source_url": "https://www.artic.edu/artworks/84088",
+   "credit": "Gift of Clara Margaret Lynch in memory of John A. Lynch",
+   "date": "1893",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "The Little Nude Model, Reading",
+   "source_url": "https://www.artic.edu/artworks/139417",
+   "credit": "Gift of the Crown Family in honor of James N. Wood",
+   "date": "1889/90",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Green and Blue: The Dancer",
+   "source_url": "https://www.artic.edu/artworks/111164",
+   "credit": "Purchased with funds provided by Dr. William D. Shorey; through prior acquisitions of the Charles Deering Collection and through prior bequest of Mrs. Gordon Palmer",
+   "date": "c. 1893",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "Trouville (Grey and Green, the Silver Sea)",
+   "source_url": "https://www.artic.edu/artworks/81572",
+   "credit": "Gift of Honoré and Potter Palmer",
+   "date": "1865",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "Portrait of Dr. William McNeill Whistler",
+   "source_url": "https://www.artic.edu/artworks/111478",
+   "credit": "Gift of Mary T. Wentworth in memory of her husband, John",
+   "date": "1871–73",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Zaandam",
+   "source_url": "https://www.artic.edu/artworks/19887",
+   "credit": "Bryan Lathrop Collection",
+   "date": "1889",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "The \"Adam and Eve,\" Old Chelsea",
+   "source_url": "https://www.artic.edu/artworks/19956",
+   "credit": "Bryan Lathrop Collection",
+   "date": "1878",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "017.jpg",
+   "title": "Sketch after \"Arrangement in Black: Lady Meux\"",
+   "source_url": "https://www.artic.edu/artworks/14530",
+   "credit": "Gift of Walter S. Brewster",
+   "date": "c. 1881",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "018.jpg",
+   "title": "Millbank",
+   "source_url": "https://www.artic.edu/artworks/13146",
+   "credit": "John H. Wrenn Memorial Collection",
+   "date": "1861",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "019.jpg",
+   "title": "The Balcony",
+   "source_url": "https://www.artic.edu/artworks/7741",
+   "credit": "Gift of Mr. and Mrs. Martin A. Ryerson",
+   "date": "1879/80",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "020.jpg",
+   "title": "Alderney Street",
+   "source_url": "https://www.artic.edu/artworks/13190",
+   "credit": "John H. Wrenn Memorial Collection",
+   "date": "1881",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  }
+ ],
+ "key_plate": "001.jpg"
+}

@@ -1,0 +1,142 @@
+{
+ "id": "apianus-astronomicum",
+ "title_ja": "アピアヌス 皇帝の天文学",
+ "title_en": "Astronomicum Caesareum",
+ "author_ja": "ペトルス・アピアヌス",
+ "author_en": "Petrus Apianus",
+ "year": "1540",
+ "kind": "天文",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "Astronomicum Caesareum (1540).f03.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_(1540).f03.jpg",
+   "credit": "This file comes from Gallica Digital Library and is available under the digital ID btv1b26000395",
+   "date": "1540",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Astronomicum Caesareum (1540).f09.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_(1540).f09.jpg",
+   "credit": "This file comes from Gallica Digital Library and is available under the digital ID btv1b26000395",
+   "date": "1540",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Astronomicum Caesareum - Peter Apianus - btv1b550076223 (004 of 114).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_-_Peter_Apianus_-_btv1b550076223_(004_of_114).jpg",
+   "credit": "Bibliothèque nationale de France",
+   "date": "1532date QS:P571,+1532-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Astronomicum Caesareum - Peter Apianus - btv1b550076223 (010 of 114).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_-_Peter_Apianus_-_btv1b550076223_(010_of_114).jpg",
+   "credit": "Bibliothèque nationale de France",
+   "date": "1532date QS:P571,+1532-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "Astronomicum Caesareum - Peter Apianus - btv1b550076223 (018 of 114).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_-_Peter_Apianus_-_btv1b550076223_(018_of_114).jpg",
+   "credit": "Bibliothèque nationale de France",
+   "date": "1532date QS:P571,+1532-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Astronomicum Caesareum - Peter Apianus - btv1b550076223 (031 of 114).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_-_Peter_Apianus_-_btv1b550076223_(031_of_114).jpg",
+   "credit": "Bibliothèque nationale de France",
+   "date": "1532date QS:P571,+1532-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Astronomicum Caesareum - Peter Apianus - btv1b550076223 (039 of 114).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_-_Peter_Apianus_-_btv1b550076223_(039_of_114).jpg",
+   "credit": "Bibliothèque nationale de France",
+   "date": "1532date QS:P571,+1532-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Astronomicum Caesareum - Peter Apianus - btv1b550076223 (047 of 114).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_-_Peter_Apianus_-_btv1b550076223_(047_of_114).jpg",
+   "credit": "Bibliothèque nationale de France",
+   "date": "1532date QS:P571,+1532-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Astronomicum Caesareum - Peter Apianus - btv1b550076223 (056 of 114).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_-_Peter_Apianus_-_btv1b550076223_(056_of_114).jpg",
+   "credit": "Bibliothèque nationale de France",
+   "date": "1532date QS:P571,+1532-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "Astronomicum Caesareum - Peter Apianus - btv1b550076223 (068 of 114).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_-_Peter_Apianus_-_btv1b550076223_(068_of_114).jpg",
+   "credit": "Bibliothèque nationale de France",
+   "date": "1532date QS:P571,+1532-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Astronomicum Caesareum - Peter Apianus - btv1b550076223 (075 of 114).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_-_Peter_Apianus_-_btv1b550076223_(075_of_114).jpg",
+   "credit": "Bibliothèque nationale de France",
+   "date": "1532date QS:P571,+1532-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Astronomicum Caesareum - Peter Apianus - btv1b550076223 (082 of 114).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_-_Peter_Apianus_-_btv1b550076223_(082_of_114).jpg",
+   "credit": "Bibliothèque nationale de France",
+   "date": "1532date QS:P571,+1532-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "Astronomicum Caesareum - Peter Apianus - btv1b550076223 (090 of 114).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_-_Peter_Apianus_-_btv1b550076223_(090_of_114).jpg",
+   "credit": "Bibliothèque nationale de France",
+   "date": "1532date QS:P571,+1532-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "Astronomicum Caesareum - Peter Apianus - btv1b550076223 (101 of 114).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_-_Peter_Apianus_-_btv1b550076223_(101_of_114).jpg",
+   "credit": "Bibliothèque nationale de France",
+   "date": "1532date QS:P571,+1532-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Astronomicum Caesareum - Peter Apianus - btv1b550076223 (110 of 114).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_-_Peter_Apianus_-_btv1b550076223_(110_of_114).jpg",
+   "credit": "Bibliothèque nationale de France",
+   "date": "1532date QS:P571,+1532-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "Astronomicum Caesareum MET DT658.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronomicum_Caesareum_MET_DT658.jpg",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "date": "May 1540date QS:P571,+1540-05-00T00:00:00Z/10",
+   "license": "CC0 (Wikimedia Commons)"
+  }
+ ],
+ "key_plate": "001.jpg",
+ "source": "Wikimedia Commonsさん",
+ "license_note": "PD-old / PD-Art（ファイルごとに確認）"
+}

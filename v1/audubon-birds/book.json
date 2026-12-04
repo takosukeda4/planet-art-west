@@ -1,0 +1,150 @@
+{
+ "id": "audubon-birds",
+ "title_ja": "アメリカの鳥",
+ "title_en": "The Birds of America",
+ "author_ja": "ジョン・ジェームズ・オーデュボン",
+ "author_en": "John James Audubon",
+ "year": "1827-38",
+ "kind": "博物",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "Hudson's Bay Lemming",
+   "source_url": "https://www.metmuseum.org/art/collection/search/10081",
+   "credit": "Gift of Mrs. Darwin S. Morse, 1963",
+   "date": "1846",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "The Birds of America from Drawings Made in the United States",
+   "source_url": "https://www.metmuseum.org/art/collection/search/370267",
+   "credit": "Bequest of Emma Sheafer, 1974",
+   "date": "1840–44",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "The Birds of America from Drawings Made in the United States",
+   "source_url": "https://www.metmuseum.org/art/collection/search/402476",
+   "credit": "Bequest of Emma Sheafer, 1974",
+   "date": "1842",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "The Viviparous Quadrupeds of North America, vol. II",
+   "source_url": "https://www.metmuseum.org/art/collection/search/421100",
+   "credit": "Bequest of Emma Sheafer, 1974",
+   "date": "1851",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "Black Warrior (No. 18)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/461548",
+   "credit": "Robert Lehman Collection, 1975",
+   "date": "1830",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Chipping Sparrow. Fringilla socialis [current name: Chipping Sparrow. Spizella passerina], from \"The Birds of America,\" plate CIV",
+   "source_url": "https://www.metmuseum.org/art/collection/search/918291",
+   "credit": "Gift of Dr. and Mrs. Michael and Elyn Stubblefield, 2024",
+   "date": "ca. 1830",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Song Sparrow. Fringilla melodia [current name: Song Sparrow. Melospiza melodia], from \"The Birds of America,\" plate 25 [later XXV]",
+   "source_url": "https://www.metmuseum.org/art/collection/search/918292",
+   "credit": "Gift of Dr. and Mrs. Michael and Elyn Stubblefield, 2024",
+   "date": "1827–38",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Bay-breasted Warbler. Setophaga castanea [current name: Bay-breasted Warbler. Dendroica castanea], from \"The Birds of America,\" plate 69 [later LXIX]",
+   "source_url": "https://www.metmuseum.org/art/collection/search/918293",
+   "credit": "Gift of Dr. and Mrs. Michael and Elyn Stubblefield, 2024",
+   "date": "1829",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Cat Bird. Turdus felivox [current name: Gray Catbird. Dumetella carolinensis], from \"The Birds of America,\" plate  CXXVIII",
+   "source_url": "https://www.metmuseum.org/art/collection/search/918294",
+   "credit": "Gift of Dr. and Mrs. Michael and Elyn Stubblefield, 2024",
+   "date": "1827–38",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "Whip-Poor-Will. Caprimulgus vociferus [current name: Eastern Whip-poor-will. Caprimulgus vociferus], from \"The Birds of America,\" plate 82 [later LXXXII]",
+   "source_url": "https://www.metmuseum.org/art/collection/search/918304",
+   "credit": "Gift of Dr. and Mrs. Michael and Elyn Stubblefield, 2024",
+   "date": "1830",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Solitary Flycatcher. Vireo solitarius [current name: Blue-headed Vireo. Vireo solitarius], from \"The Birds of America,\" plate 28 [later XXVIII]",
+   "source_url": "https://www.metmuseum.org/art/collection/search/918305",
+   "credit": "Gift of Dr. and Mrs. Michael and Elyn Stubblefield, 2024",
+   "date": "1827–38",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Traill's Flycatcher. Muscicapa trailii [current name: Willow Flycatcher. Empidonax traillii], from \"The Birds of America,\" plate 45 [later XLV]",
+   "source_url": "https://www.metmuseum.org/art/collection/search/918306",
+   "credit": "Gift of Dr. and Mrs. Michael and Elyn Stubblefield, 2024",
+   "date": "1828",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "Hermit Thrush. Catharus guttatus [current name: Hermit Thrush. Turdus solitarius], from \"The Birds of America,\" plate 58 [later LVIII]",
+   "source_url": "https://www.metmuseum.org/art/collection/search/918307",
+   "credit": "Gift of Dr. and Mrs. Michael and Elyn Stubblefield, 2024",
+   "date": "1829",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "Marsh Wren. Troglodytes palustris [current name: Marsh Wren. Cistothorus palustris], from \"The Birds of America,\" plate 98 [misnumbered, should be 100] [later C]",
+   "source_url": "https://www.metmuseum.org/art/collection/search/918308",
+   "credit": "Gift of Dr. and Mrs. Michael and Elyn Stubblefield, 2024",
+   "date": "1830",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Hooded Warbler. Sylvia mitrata [current name: Hooded Warbler. Wilsonia citrina], from \"The Birds of America,\" plate CX",
+   "source_url": "https://www.metmuseum.org/art/collection/search/918309",
+   "credit": "Gift of Dr. and Mrs. Michael and Elyn Stubblefield, 2024",
+   "date": "1831",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "Pewee or Pewit Flycatcher. Muscicapa fusca [current name: Eastern Phoebe. Sayornis phoebe], from \"The Birds of America,\" plate CXX",
+   "source_url": "https://www.metmuseum.org/art/collection/search/918310",
+   "credit": "Gift of Dr. and Mrs. Michael and Elyn Stubblefield, 2024",
+   "date": "1827–38",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "017.jpg",
+   "title": "Prairie Titlark. Anthus hypogaeus [current name: American Pipit. Anthus rubescens], from \"The Birds of America,\" plate 80 [later LXXX]",
+   "source_url": "https://www.metmuseum.org/art/collection/search/918311",
+   "credit": "Gift of Dr. and Mrs. Michael and Elyn Stubblefield, 2024",
+   "date": "1830",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  }
+ ],
+ "key_plate": "001.jpg",
+ "source": "メトロポリタン美術館さん（Met Open Access）",
+ "license_note": "CC0（isPublicDomain）"
+}

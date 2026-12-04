@@ -1,0 +1,206 @@
+{
+ "id": "turner",
+ "title_ja": "ターナー",
+ "title_en": "Turner",
+ "author_ja": "J・M・W・ターナー",
+ "author_en": "J. M. W. Turner",
+ "year": "1800-45",
+ "kind": "西洋画集",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "The Fort of L'Esseillon, Val de la Maurienne, France",
+   "source_url": "https://www.metmuseum.org/art/collection/search/343384",
+   "credit": "Bequest of Walter C. Baker, 1971",
+   "date": "1835–36",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Lake of Thun, Swiss, part III, plate 15 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/359776",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "June 10, 1808",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "The Woman and Tambourine, part I, plate 3 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382909",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "June 11, 1807",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Jason, part I, plate 6 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382911",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "June 11, 1807",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "The Castle above the Meadows, part II, plate 8 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382913",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "1808",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Ships in a Breeze, part II, plate 10 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382915",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "February 20, 1808",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Pembury Mill, Kent, part III, plate 12 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382917",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "June 10, 1808",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Dunstanborough Castle, part III, plate 14 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382919",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "June 10, 1808",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "The Fifth Plague of Egypt, part III, plate 16 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382920",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "June 10, 1808",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "Little Devil's Bridge over the Russ, above Altdorft, Switzerland, part IV, plate 19 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382922",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "March 29, 1809",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Morpeth North, part IV, plate 21 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382924",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "March 29, 1809",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Coast of Yorkshire, Near Whitby, part V, plate 24 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382927",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "January 1, 1811",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "Windmill and  Lock, part VI, plate 27 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382930",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "June 1, 1811",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "Near Blair Athol, Scotland, part VI, plate 30 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382933",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "June 1, 1811",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Scene in the Campagna, part VIII, plate 38 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382941",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "February 1, 1812",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "River Wye, part X, plate 48 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382951",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "May 23, 1812",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "017.jpg",
+   "title": "Solitude, or The Reading Magdalen, part XI, plate 53 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382955",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "May 12, 1814",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "018.jpg",
+   "title": "The Tenth Plague of Egypt, part XII, plate 61 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382963",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "January 1, 1816",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "019.jpg",
+   "title": "East Gate, Winchelsea, Sussex, part XIV, plate 67 from \"Liber Studiorum\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382969",
+   "credit": "Harris Brisbane Dick Fund, 1928",
+   "date": "January 1, 1819",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "020.jpg",
+   "title": "Scene on the French Coast (Liber Studiorum, part I, plate 4)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382975",
+   "credit": "H.O. Havemeyer Collection, Bequest of Mrs. H.O. Havemeyer, 1929",
+   "date": "June 11, 1807",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "021.jpg",
+   "title": "Pembury Mill, Kent (Liber Studiorum, part III, plate 12)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382979",
+   "credit": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1950",
+   "date": "June 10, 1808",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "022.jpg",
+   "title": "The Fifth Plague of Egypt (Liber Studiorum, part III, plate 16)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382982",
+   "credit": "Gift of Edwin De T. Bechtel, 1951",
+   "date": "June 10, 1808",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "023.jpg",
+   "title": "The Farm-Yard with the Cock (Liber Studiorum, part IV, plate 17)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382983",
+   "credit": "Gift of William Loring Andrews, 1883, transferred from the Library",
+   "date": "March 29, 1809",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "024.jpg",
+   "title": "Drawing of the Clyde (Liber Studiorum, part IV, plate 18)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382999",
+   "credit": "Gift of Mary W. Tweed, 1929",
+   "date": "March 29, 1809",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  }
+ ],
+ "key_plate": "001.jpg",
+ "source": "メトロポリタン美術館さん（Met Open Access）",
+ "license_note": "CC0（isPublicDomain）"
+}

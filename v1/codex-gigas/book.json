@@ -1,0 +1,142 @@
+{
+ "id": "codex-gigas",
+ "title_ja": "コーデックス・ギガス（悪魔の聖書）",
+ "title_en": "Codex Gigas",
+ "author_ja": "ヘルマン修道士（伝）",
+ "author_en": "unknown (Herman the Recluse, attributed)",
+ "year": "13世紀",
+ "kind": "写本・手稿",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "Alphabet samples in Codex Gigas.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Alphabet_samples_in_Codex_Gigas.jpg",
+   "credit": "https://www.wdl.org/en/item/3042/view/1/2/",
+   "date": "1360",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "CodexGigas 023 Leviticus.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CodexGigas_023_Leviticus.jpg",
+   "credit": "http://www.kb.se/codex-gigas/eng/",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "CodexGigas 055 Judges.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CodexGigas_055_Judges.jpg",
+   "credit": "http://www.kb.se/codex-gigas/eng/",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "CodexGigas 103 Daniel.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CodexGigas_103_Daniel.jpg",
+   "credit": "http://www.kb.se/codex-gigas/eng/",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "CodexGigas 136 I-IISamuel.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CodexGigas_136_I-IISamuel.jpg",
+   "credit": "http://www.kb.se/codex-gigas/eng/",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "CodexGigas 184 WisdomofJesusSonofSirach.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CodexGigas_184_WisdomofJesusSonofSirach.jpg",
+   "credit": "http://www.kb.se/codex-gigas/eng/",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "CodexGigas 216 Judith.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CodexGigas_216_Judith.jpg",
+   "credit": "http://www.kb.se/codex-gigas/eng/",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "CodexGigas 249 AntiquitatesIudaicae.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CodexGigas_249_AntiquitatesIudaicae.jpg",
+   "credit": "http://www.kb.se/codex-gigas/eng/",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "CodexGigas 297 AntiquitatesIudaicae.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CodexGigas_297_AntiquitatesIudaicae.jpg",
+   "credit": "https://www.kb.se/codex-gigas/eng/",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "CodexGigas 329 AntiquitatesIudaicae.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CodexGigas_329_AntiquitatesIudaicae.jpg",
+   "credit": "http://www.kb.se/codex-gigas/eng/",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "CodexGigas 378 DebelloIudaico.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CodexGigas_378_DebelloIudaico.jpg",
+   "credit": "http://www.kb.se/codex-gigas/eng/",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "CodexGigas 410 Isidorus.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CodexGigas_410_Isidorus.jpg",
+   "credit": "http://www.kb.se/codex-gigas/eng/",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "CodexGigas 442 Isidorus.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CodexGigas_442_Isidorus.jpg",
+   "credit": "http://www.kb.se/codex-gigas/eng/",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "CodexGigas 472 Isidorus.png",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CodexGigas_472_Isidorus.png",
+   "credit": "http://www.kb.se/codex-gigas/eng/",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "CodexGigas 489 ConstantinusAfricanus,Practica.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CodexGigas_489_ConstantinusAfricanus,Practica.jpg",
+   "credit": "http://www.kb.se/codex-gigas/eng/",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "CodexGigas 513 Mark.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CodexGigas_513_Mark.jpg",
+   "credit": "http://www.kb.se/codex-gigas/eng/",
+   "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  }
+ ],
+ "key_plate": "001.jpg",
+ "source": "Wikimedia Commonsさん",
+ "license_note": "PD-old / PD-Art（ファイルごとに確認）"
+}

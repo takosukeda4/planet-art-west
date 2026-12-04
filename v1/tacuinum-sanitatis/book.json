@@ -1,0 +1,110 @@
+{
+ "id": "tacuinum-sanitatis",
+ "title_ja": "健康全書（タクイヌム・サニタティス）",
+ "title_en": "Tacuinum Sanitatis",
+ "author_ja": "イブン・ブトラーン（原著）",
+ "author_en": "Ibn Butlan (original author)",
+ "year": "14-15世紀",
+ "kind": "写本・手稿",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "Fructus mandragorae Tacuinum sanitatis.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fructus_mandragorae_Tacuinum_sanitatis.jpg",
+   "credit": "Tacuinum sanitatis",
+   "date": "14th centurydate QS:P,+1350-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Ibn ButlānTaqwin al-Sihhah, traduction latine diteTacuinum sanitatis. - btv1b108893246 (02 of 68).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ibn_Butl%C4%81nTaqwin_al-Sihhah,_traduction_latine_diteTacuinum_sanitatis._-_btv1b108893246_(02_of_68).jpg",
+   "credit": "Bibliothèque nationale de France. Département des Manuscrits. Latin 6977\n{{ARK-BNF{{|}}ark:/12148/btv1b108893246}}",
+   "date": "between 1250 and 1300date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1250-00-00T00:00:00Z/9,P1326,+1300-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Ibn ButlānTaqwin al-Sihhah, traduction latine diteTacuinum sanitatis. - btv1b108893246 (04 of 68).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ibn_Butl%C4%81nTaqwin_al-Sihhah,_traduction_latine_diteTacuinum_sanitatis._-_btv1b108893246_(04_of_68).jpg",
+   "credit": "Bibliothèque nationale de France. Département des Manuscrits. Latin 6977\n{{ARK-BNF{{|}}ark:/12148/btv1b108893246}}",
+   "date": "between 1250 and 1300date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1250-00-00T00:00:00Z/9,P1326,+1300-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Ibn ButlānTaqwin al-Sihhah, traduction latine diteTacuinum sanitatis. - btv1b108893246 (17 of 68).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ibn_Butl%C4%81nTaqwin_al-Sihhah,_traduction_latine_diteTacuinum_sanitatis._-_btv1b108893246_(17_of_68).jpg",
+   "credit": "Bibliothèque nationale de France. Département des Manuscrits. Latin 6977\n{{ARK-BNF{{|}}ark:/12148/btv1b108893246}}",
+   "date": "between 1250 and 1300date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1250-00-00T00:00:00Z/9,P1326,+1300-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "Ibn ButlānTaqwin al-Sihhah, traduction latine diteTacuinum sanitatis. - btv1b108893246 (43 of 68).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ibn_Butl%C4%81nTaqwin_al-Sihhah,_traduction_latine_diteTacuinum_sanitatis._-_btv1b108893246_(43_of_68).jpg",
+   "credit": "Bibliothèque nationale de France. Département des Manuscrits. Latin 6977\n{{ARK-BNF{{|}}ark:/12148/btv1b108893246}}",
+   "date": "between 1250 and 1300date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1250-00-00T00:00:00Z/9,P1326,+1300-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Ibn ButlānTaqwin al-Sihhah, traduction latine diteTacuinum sanitatis. - btv1b108893246 (65 of 68).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ibn_Butl%C4%81nTaqwin_al-Sihhah,_traduction_latine_diteTacuinum_sanitatis._-_btv1b108893246_(65_of_68).jpg",
+   "credit": "Bibliothèque nationale de France. Département des Manuscrits. Latin 6977\n{{ARK-BNF{{|}}ark:/12148/btv1b108893246}}",
+   "date": "between 1250 and 1300date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1250-00-00T00:00:00Z/9,P1326,+1300-00-00T00:00:00Z/9",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Melones dulces (Wiener Tacuinum).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Melones_dulces_(Wiener_Tacuinum).jpg",
+   "credit": "Scan aus: Hans Biedermann –- Medicina Magica –- Metaphysische Heilmethoden in spätantiken und mittelalterlichen Handschriften, Akademische Druck- und Verlagsans",
+   "date": "circa 1390date QS:P,+1390-00-00T00:00:00Z/9,P1480,Q5727902",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Tacuinum Sanitatis Crocus.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tacuinum_Sanitatis_Crocus.jpg",
+   "credit": "Tacuinum-Sanitatis-Manuskript Cod. Ser. n. 2644, fol. 40v Österreichische Nationalbibliothek ca. 1390–1400 Europeana",
+   "date": "14th centurydate QS:P,+1350-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Tacuinum Sanitatis-cabbage harvest.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tacuinum_Sanitatis-cabbage_harvest.jpg",
+   "credit": "This file comes from Gallica Digital Library and is available under the digital ID btv1b105072169/f53",
+   "date": "",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "Tacuinum sanitatis Aneti.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tacuinum_sanitatis_Aneti.jpg",
+   "credit": "Tacuinum Sanitatis. Florentiner Manuskript",
+   "date": "14th centurydate QS:P,+1350-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Tacuinum sanitatis Castanea.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tacuinum_sanitatis_Castanea.jpg",
+   "credit": "Tacuinum sanitatis",
+   "date": "14th centurydate QS:P,+1350-00-00T00:00:00Z/7",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Tacuinum sanitatis Viola.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tacuinum_sanitatis_Viola.jpg",
+   "credit": "Tacuinum sanitatis (Ibn Butlan)",
+   "date": "Manuskript 14. Jahrhundert",
+   "license": "Public domain (Wikimedia Commons)"
+  }
+ ],
+ "key_plate": "001.jpg",
+ "source": "Wikimedia Commonsさん",
+ "license_note": "PD-old / PD-Art（ファイルごとに確認）"
+}

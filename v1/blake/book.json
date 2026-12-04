@@ -1,0 +1,206 @@
+{
+ "id": "blake",
+ "title_ja": "ブレイク 詩と版画",
+ "title_en": "William Blake",
+ "author_ja": "ウィリアム・ブレイク",
+ "author_en": "William Blake",
+ "year": "1790-1827",
+ "kind": "西洋画集",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "Songs of Innocence: Title Page",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347889",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Songs of Innocence: Introduction",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347901",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Songs of Innocence: The Ecchoing Green",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347903",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Songs of Innocence: The Lamb",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347905",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "Songs of Innocence: The Little Black Boy (second plate)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347907",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Songs of Innocence: The Chimney Sweeper",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347918",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Songs of Innocence: The Little Boy Found",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347923",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Songs of Innocence: A Cradle Song",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347925",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Songs of Innocence: A Cradle Song (second plate)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347926",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "Songs of Innocence: Holy Thursday",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347928",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Songs of Innocence: Night (second plate)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347930",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Songs of Innocence: Spring (second plate)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347932",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "Songs of Innocence: Infant Joy",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347934",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "Songs of Innocence: On Anothers Sorrow",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347936",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Songs of Experience: Title-page",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347939",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1794] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "Songs of Experience: Introduction",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347955",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1794] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "017.jpg",
+   "title": "Songs of Experience: The Clod & the Pebble",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347961",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1794] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "018.jpg",
+   "title": "Songs of Experience: The Little Girl Lost",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347966",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "019.jpg",
+   "title": "Songs of Experience: The Little Girl Found (second plate)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347969",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1789] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "020.jpg",
+   "title": "Songs of Experience: Nurses Song",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347972",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1794] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "021.jpg",
+   "title": "Songs of Experience: The Fly",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347974",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1794] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "022.jpg",
+   "title": "Songs of Experience: My Pretty Rose Tree, Ah! Sun-Flower, The Lilly",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347980",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1794] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "023.jpg",
+   "title": "Songs of Experience: The Tyger",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347983",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1794] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "024.jpg",
+   "title": "Songs of Experience: The Little Vagabond",
+   "source_url": "https://www.metmuseum.org/art/collection/search/347989",
+   "credit": "Rogers Fund, 1917",
+   "date": "[1794] printed ca. 1825",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  }
+ ],
+ "key_plate": "001.jpg",
+ "source": "メトロポリタン美術館さん（Met Open Access）",
+ "license_note": "CC0（isPublicDomain）"
+}

@@ -1,0 +1,175 @@
+{
+ "id": "gauguin",
+ "title_ja": "ゴーギャン",
+ "title_en": "Gauguin",
+ "author_ja": "ポール・ゴーギャン",
+ "author_en": "Paul Gauguin",
+ "year": "1880-1903",
+ "kind": "西洋画集",
+ "tier": "有名",
+ "cover": "",
+ "source": "シカゴ美術館さん",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "Mahana no atua (Day of the God)",
+   "source_url": "https://www.artic.edu/artworks/27943",
+   "credit": "Helen Birch Bartlett Memorial Collection",
+   "date": "1894",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Arlésiennes (Mistral)",
+   "source_url": "https://www.artic.edu/artworks/19339",
+   "credit": "Mr. and Mrs. Lewis Larned Coburn Memorial Collection",
+   "date": "1888",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Merahi metua no Tehamana (Tehamana Has Many Parents or The Ancestors of Tehamana)",
+   "source_url": "https://www.artic.edu/artworks/60812",
+   "credit": "Gift of Mr. and Mrs. Charles Deering McCormick",
+   "date": "1893",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "No te aha oe riri (Why Are You Angry?)",
+   "source_url": "https://www.artic.edu/artworks/16496",
+   "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+   "date": "1896",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "Polynesian Woman with Children",
+   "source_url": "https://www.artic.edu/artworks/34461",
+   "credit": "Helen Birch Bartlett Memorial Collection",
+   "date": "1901",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Te raau rahi (The Big Tree)",
+   "source_url": "https://www.artic.edu/artworks/111062",
+   "credit": "Gift of Kate L. Brewster",
+   "date": "1891",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Woman in Front of a Still Life by Cezanne",
+   "source_url": "https://www.artic.edu/artworks/16648",
+   "credit": "Joseph Winterbotham Collection",
+   "date": "1890",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Te burao (The Hibiscus Tree)",
+   "source_url": "https://www.artic.edu/artworks/8360",
+   "credit": "Joseph Winterbotham Collection",
+   "date": "1892",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Still Life: Wood Tankard and Metal Pitcher",
+   "source_url": "https://www.artic.edu/artworks/153797",
+   "credit": "A Millennium Gift of Sara Lee Corporation",
+   "date": "1880",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "Seated Breton Woman",
+   "source_url": "https://www.artic.edu/artworks/15860",
+   "credit": "Mr. and Mrs. Carter H. Harrison Collection",
+   "date": "1886",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Nativity (Mother and Child Surrounded by Five Figures)",
+   "source_url": "https://www.artic.edu/artworks/20172",
+   "credit": "Gift of Robert Allerton",
+   "date": "c. 1902",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Crouching Tahitian Woman (related to the painting Nafea faa ipoipo [When Will You Marry?])",
+   "source_url": "https://www.artic.edu/artworks/51374",
+   "credit": "Margaret Day Blake Collection",
+   "date": "1891/93",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "Earthly Paradise",
+   "source_url": "https://www.artic.edu/artworks/188629",
+   "credit": "Through prior gift of Henry Morgen, Ann G. Morgen, Meyer Wasser, and Ruth G. Wasser; purchased with funds provided by Edward M. Blair",
+   "date": "1888",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "Jean René Gauguin",
+   "source_url": "https://www.artic.edu/artworks/75993",
+   "credit": "H. Karl and Nancy von Maltitz Endowment",
+   "date": "1881",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Two Tahitian Women in a Landscape",
+   "source_url": "https://www.artic.edu/artworks/5513",
+   "credit": "Gift of Emily Crane Chadbourne",
+   "date": "c. 1892",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "Maoris and Animals",
+   "source_url": "https://www.artic.edu/artworks/3665",
+   "credit": "Gift of the Print and Drawing Club",
+   "date": "1896/97",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "017.jpg",
+   "title": "Pape moe",
+   "source_url": "https://www.artic.edu/artworks/86308",
+   "credit": "Gift of Emily Crane Chadbourne",
+   "date": "1893/94",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "018.jpg",
+   "title": "L’univers est créé (The Universe Is Being Created), from the Noa Noa Suite",
+   "source_url": "https://www.artic.edu/artworks/63038",
+   "credit": "Clarence Buckingham Collection",
+   "date": "1893/94",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "019.jpg",
+   "title": "Heads of Tahitian Women, Frontal and Profile Views",
+   "source_url": "https://www.artic.edu/artworks/4939",
+   "credit": "Gift of David Adler and his friends",
+   "date": "1891/93",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  },
+  {
+   "file": "020.jpg",
+   "title": "Breton Bather",
+   "source_url": "https://www.artic.edu/artworks/55341",
+   "credit": "Gift of Mrs. Charles B. Goodspeed",
+   "date": "1886/87",
+   "license": "CC0 (Art Institute of Chicago, is_public_domain=true)"
+  }
+ ],
+ "key_plate": "001.jpg"
+}

@@ -1,0 +1,206 @@
+{
+ "id": "renoir",
+ "title_ja": "ルノワール",
+ "title_en": "Renoir",
+ "author_ja": "ピエール＝オーギュスト・ルノワール",
+ "author_en": "Pierre-Auguste Renoir",
+ "year": "1860-1919",
+ "kind": "西洋画集",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "Young Woman with a Muff",
+   "source_url": "https://www.metmuseum.org/art/collection/search/339674",
+   "credit": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+   "date": "1860–1919",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Studies of Landscape, Trees, and Exotic Fruit",
+   "source_url": "https://www.metmuseum.org/art/collection/search/339677",
+   "credit": "Rogers Fund, 1966",
+   "date": "ca. 1885",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Two Bathers (Les Deux Baigneuses), from \"L'Estampe Originale\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/358765",
+   "credit": "Rogers Fund, 1922",
+   "date": "1895",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Les Deux Baigneuses (Cancelled impression)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/358770",
+   "credit": "Bequest of Scofield Thayer, 1982",
+   "date": "1895",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "Auguste Rodin",
+   "source_url": "https://www.metmuseum.org/art/collection/search/358923",
+   "credit": "Harris Brisbane Dick Fund, 1931",
+   "date": "1900",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Standing Bather",
+   "source_url": "https://www.metmuseum.org/art/collection/search/358927",
+   "credit": "Harris Brisbane Dick Fund, 1931",
+   "date": "1896",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Pierre Renoir from the Front (Head of a Child / Tête d'enfant), from \"L'Estampe Originale\"",
+   "source_url": "https://www.metmuseum.org/art/collection/search/358929",
+   "credit": "Rogers Fund, 1922",
+   "date": "1893",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Madame Édouard Bernier (Marie-Octavie-Stéphanie Laurens, 1838–1920)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437424",
+   "credit": "Gift of Margaret Seligman Lewisohn, in memory of her husband, Sam A. Lewisohn, and of her sister-in-law, Adele Lewisohn Lehman, 1951",
+   "date": "1871",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "View of the Seacoast near Wargemont in Normandy",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437426",
+   "credit": "Bequest of Julia W. Emmons, 1956",
+   "date": "1880",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "The Bay of Naples",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437427",
+   "credit": "Bequest of Julia W. Emmons, 1956",
+   "date": "1881",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Still Life with Peaches",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437429",
+   "credit": "Bequest of Stephen C. Clark, 1960",
+   "date": "1881",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Hills around the Bay of Moulin Huet, Guernsey",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437431",
+   "credit": "Bequest of Julia W. Emmons, 1956",
+   "date": "1883",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "Tilla Durieux (Ottilie Godeffroy, 1880–1971)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437432",
+   "credit": "Bequest of Stephen C. Clark, 1960",
+   "date": "1914",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "In the Meadow",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437434",
+   "credit": "Bequest of Sam A. Lewisohn, 1951",
+   "date": "1888–92",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "A Road in Louveciennes",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437436",
+   "credit": "The Lesley and Emma Sheafer Collection, Bequest of Emma A. Sheafer, 1973",
+   "date": "ca. 1870",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "Young Woman (La Servante)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437437",
+   "credit": "Bequest of Stephen C. Clark, 1960",
+   "date": "ca. 1875",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "017.jpg",
+   "title": "A Young Girl with Daisies",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437439",
+   "credit": "The Mr. and Mrs. Henry Ittleson Jr. Purchase Fund, 1959",
+   "date": "1889",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "018.jpg",
+   "title": "Nini in the Garden (Nini Lopez)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/438010",
+   "credit": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 2002, Bequest of Walter H. Annenberg, 2002",
+   "date": "1876",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "019.jpg",
+   "title": "Bouquet of Chrysanthemums",
+   "source_url": "https://www.metmuseum.org/art/collection/search/438012",
+   "credit": "The Walter H. and Leonore Annenberg Collection, Bequest of Walter H. Annenberg, 2002",
+   "date": "1881",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "020.jpg",
+   "title": "The Daughters of Catulle Mendès, Huguette (1871–1964), Claudine (1876–1937), and Helyonne (1879–1955)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/438014",
+   "credit": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 1998, Bequest of Walter H. Annenberg, 2002",
+   "date": "1888",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "021.jpg",
+   "title": "Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848–1904) and Her Children, Georgette-Berthe (1872–1945) and Paul-Emile-Charles (1875–1895)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/438815",
+   "credit": "Catharine Lorillard Wolfe Collection, Wolfe Fund, 1907",
+   "date": "1878",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "022.jpg",
+   "title": "Figures on the Beach",
+   "source_url": "https://www.metmuseum.org/art/collection/search/459109",
+   "credit": "Robert Lehman Collection, 1975",
+   "date": "1890",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "023.jpg",
+   "title": "Sea and Cliffs",
+   "source_url": "https://www.metmuseum.org/art/collection/search/459111",
+   "credit": "Robert Lehman Collection, 1975",
+   "date": "ca. 1885",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "024.jpg",
+   "title": "Two Young Girls at the Piano",
+   "source_url": "https://www.metmuseum.org/art/collection/search/459112",
+   "credit": "Robert Lehman Collection, 1975",
+   "date": "1892",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  }
+ ],
+ "key_plate": "001.jpg",
+ "source": "メトロポリタン美術館さん（Met Open Access）",
+ "license_note": "CC0（isPublicDomain）"
+}

@@ -1,0 +1,174 @@
+{
+ "id": "sargent-watercolors",
+ "title_ja": "サージェント 水彩",
+ "title_en": "Sargent Watercolors",
+ "author_ja": "ジョン・シンガー・サージェント",
+ "author_en": "John Singer Sargent",
+ "year": "1900-25",
+ "kind": "西洋画集",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "Abriès",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12025",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "ca. 1912",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Camp with Ambulance",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12029",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "1918",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Arab Woman",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12031",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "1905–6",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Bather, Florida",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12040",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "1917",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "View from Mount Pilatus",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12042",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "1870",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Borgo San Lorenzo (2)",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12049",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "ca. 1910",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Camouflaged Field in France",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12054",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "1918",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Clouds",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12062",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "1897",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Figure in Hammock, Florida",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12080",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "1917",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "From Jerusalem",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12097",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "1905–6",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Green Door, Santa Maria della Salute",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12107",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "ca. 1904",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Loggia, Villa Giulia, Rome",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12118",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "ca. 1907",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "Italian Model",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12120",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "After 1900",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "Landscape with Goatherd",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12122",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "1890–1891",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Military Camp",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12135",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "1918",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "Mürren",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12143",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "1870",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "017.jpg",
+   "title": "Rushing Brook",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12169",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "ca. 1904–11",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "018.jpg",
+   "title": "Spanish Midday, Aranjuez",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12304",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "1903",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "019.jpg",
+   "title": "Tiepolo Ceiling, Milan",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12435",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "ca. 1898–1900",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "file": "020.jpg",
+   "title": "Tommies Bathing",
+   "source_url": "https://www.metmuseum.org/art/collection/search/12439",
+   "credit": "Gift of Mrs. Francis Ormond, 1950",
+   "date": "1918",
+   "license": "CC0 (Met Open Access, isPublicDomain=true)"
+  }
+ ],
+ "key_plate": "001.jpg",
+ "source": "メトロポリタン美術館さん（Met Open Access）",
+ "license_note": "CC0（isPublicDomain）"
+}

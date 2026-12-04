@@ -1,0 +1,142 @@
+{
+ "id": "voynich-manuscript",
+ "title_ja": "ヴォイニッチ手稿",
+ "title_en": "Voynich Manuscript (Beinecke MS 408)",
+ "author_ja": "作者不明（15世紀ヨーロッパ）",
+ "author_en": "unknown (15th c. Europe)",
+ "year": "1404-38頃",
+ "kind": "写本・手稿",
+ "plates": [
+  {
+   "file": "001.jpg",
+   "title": "DroseraVoynichManuscriptF56r.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DroseraVoynichManuscriptF56r.jpg",
+   "credit": "",
+   "date": "",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "002.jpg",
+   "title": "Voynich Manuscript (101).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(101).jpg",
+   "credit": "Beinecke Rare Book &amp; Manuscript Library, Yale University ([1]).",
+   "date": "Exact date of creation unknown, thought to have been written in the 15th or 16th century.",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "003.jpg",
+   "title": "Voynich Manuscript (106).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(106).jpg",
+   "credit": "Beinecke Rare Book &amp; Manuscript Library, Yale University ([1]).",
+   "date": "Exact date of creation unknown, thought to have been written in the 15th or 16th century.",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "004.jpg",
+   "title": "Voynich Manuscript (11).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(11).jpg",
+   "credit": "Beinecke Rare Book &amp; Manuscript Library, Yale University ([1]).",
+   "date": "Exact date of creation unknown, thought to have been written in the 15th or 16th century.",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "005.jpg",
+   "title": "Voynich Manuscript (115).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(115).jpg",
+   "credit": "Beinecke Rare Book &amp; Manuscript Library, Yale University ([1]).",
+   "date": "Exact date of creation unknown, thought to have been written in the 15th or 16th century.",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Voynich Manuscript (12).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(12).jpg",
+   "credit": "Beinecke Rare Book &amp; Manuscript Library, Yale University ([1]).",
+   "date": "Exact date of creation unknown, thought to have been written in the 15th or 16th century.",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Voynich Manuscript (123).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(123).jpg",
+   "credit": "Beinecke Rare Book &amp; Manuscript Library, Yale University ([1]).",
+   "date": "Exact date of creation unknown, thought to have been written in the 15th or 16th century.",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Voynich Manuscript (13).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(13).jpg",
+   "credit": "Beinecke Rare Book &amp; Manuscript Library, Yale University ([1]).",
+   "date": "Exact date of creation unknown, thought to have been written in the 15th or 16th century.",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Voynich Manuscript (134).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(134).jpg",
+   "credit": "Beinecke Rare Book &amp; Manuscript Library, Yale University ([1]).",
+   "date": "Exact date of creation unknown, thought to have been written in the 15th or 16th century.",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "010.jpg",
+   "title": "Voynich Manuscript (138).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(138).jpg",
+   "credit": "Beinecke Rare Book &amp; Manuscript Library, Yale University ([1]).",
+   "date": "Exact date of creation unknown, thought to have been written in the 15th or 16th century.",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Voynich Manuscript (142).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(142).jpg",
+   "credit": "Beinecke Rare Book &amp; Manuscript Library, Yale University ([1]).",
+   "date": "Exact date of creation unknown, thought to have been written in the 15th or 16th century.",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "012.jpg",
+   "title": "Voynich Manuscript (17).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(17).jpg",
+   "credit": "Beinecke Rare Book &amp; Manuscript Library, Yale University ([1]).",
+   "date": "Exact date of creation unknown, thought to have been written in the 15th or 16th century.",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "013.jpg",
+   "title": "Voynich Manuscript (2).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(2).jpg",
+   "credit": "Beinecke Rare Book &amp; Manuscript Library, Yale University ([1]).",
+   "date": "Exact date of creation unknown, thought to have been written in the 15th or 16th century.",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "014.jpg",
+   "title": "Voynich Manuscript (3).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(3).jpg",
+   "credit": "Beinecke Rare Book &amp; Manuscript Library, Yale University ([1]).",
+   "date": "Exact date of creation unknown, thought to have been written in the 15th or 16th century.",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Voynich Manuscript (32).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(32).jpg",
+   "credit": "Beinecke Rare Book &amp; Manuscript Library, Yale University ([1]).",
+   "date": "Exact date of creation unknown, thought to have been written in the 15th or 16th century.",
+   "license": "Public domain (Wikimedia Commons)"
+  },
+  {
+   "file": "016.jpg",
+   "title": "Voynich Manuscript (6).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(6).jpg",
+   "credit": "Beinecke Rare Book &amp; Manuscript Library, Yale University ([1]).",
+   "date": "Exact date of creation unknown, thought to have been written in the 15th or 16th century.",
+   "license": "Public domain (Wikimedia Commons)"
+  }
+ ],
+ "key_plate": "001.jpg",
+ "source": "Wikimedia Commonsさん",
+ "license_note": "PD-old / PD-Art（ファイルごとに確認）"
+}
